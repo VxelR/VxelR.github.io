@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Axel Riffo · Desarrollador Full Stack</title>
+<meta name="description" content="Ingeniero en Informática en Santiago. Sistemas web, automatización y apps.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0c10;--tx:#f4f4ef;--mut:#a3a8b0;--ac:#c6f24e;--ink:#0a0c10;--line:#262a31;
+--d:"Space Grotesk",Bahnschrift,"Segoe UI",sans-serif;--b:Inter,"Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font:17px/1.6 var(--b);overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+img{display:block;width:100%;height:auto}
+.w{max-width:1200px;margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:var(--d);font-weight:700;letter-spacing:-.04em;line-height:.95}
+
+nav{position:sticky;top:0;z-index:9;background:var(--bg)}
+section{scroll-margin-top:68px}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:68px;font-weight:600}
+nav ul{display:flex;gap:28px;list-style:none;font-size:.92rem}
+nav a:hover{color:var(--ac)}
+.logo{font:700 1.2rem var(--d)}
+
+.hero{padding:28px 0 44px}
+h1{font-size:clamp(1.9rem,9.4vw,7.9rem);text-transform:uppercase}
+h1 span{display:block;color:var(--ac)}
+.hrow{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-top:28px}
+.hrow p{max-width:34em;font-size:1.15rem}
+.hrow p b{color:var(--ac)}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-block;text-align:center;font:700 1rem var(--d);padding:15px 26px;border:2px solid var(--tx);transition:background .15s,color .15s}
+.btn:hover{background:var(--tx);color:var(--ink)}
+.btn.p{background:var(--ac);border-color:var(--ac);color:var(--ink)}
+.btn.p:hover{background:var(--tx);border-color:var(--tx)}
+
+.lime{background:var(--ac);color:var(--ink)}
+.paper{background:var(--tx);color:var(--ink)}
+.blk{padding:72px 0 80px}
+.tag{font:700 .9rem var(--d);text-transform:uppercase;letter-spacing:.04em;margin-bottom:14px}
+h2{font-size:clamp(3.2rem,11vw,8.5rem)}
+.intro{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:end;margin-bottom:40px}
+.intro p{font-size:1.15rem}
+.stack-tags{font:700 1rem var(--d);margin-top:14px}
+.frame{border:3px solid var(--ink);background:var(--ink);box-shadow:14px 14px 0 rgba(10,12,16,.9)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-right:14px}
+figcaption{font-size:.85rem;margin-top:24px;font-weight:600}
+figure{min-width:0}
+.dark .frame{border-color:var(--line);box-shadow:14px 14px 0 var(--ac)}
+
+.row{display:grid;grid-template-columns:1.5fr 1fr;gap:40px;align-items:end;padding:56px 0;border-bottom:2px solid var(--line)}
+.row h3{font-size:clamp(2.4rem,7vw,5.4rem)}
+.row p{color:var(--mut)}
+.row .tag{color:var(--ac)}
+.row .stack-tags{color:var(--tx)}
+.row:last-child{border:0}
+
+.job{display:grid;grid-template-columns:220px 1fr 1.3fr;gap:28px;padding:28px 0;border-top:3px solid var(--ink)}
+.job .d{font:700 1rem var(--d)}
+.job h3{font-size:1.6rem;line-height:1.1;letter-spacing:-.02em}
+.skills{margin-top:56px;font:700 clamp(1.6rem,4.2vw,3.1rem)/1.25 var(--d);letter-spacing:-.03em}
+.skills i{font-style:normal;opacity:.35}
+
+.end{padding:110px 0 90px}
+.end h2{margin-bottom:36px}
+footer{padding:22px 0;font-size:.85rem;font-weight:600}
+
+@media(max-width:820px){
+ nav ul{display:none}
+ .btns{width:100%}
+ .btns .btn{flex:1 1 40%}
+ .btns .btn.p{flex-basis:100%}
+ .intro,.row,.duo{grid-template-columns:1fr}
+ .intro{gap:18px}
+ .row{gap:18px;padding:44px 0}
+ .job{grid-template-columns:1fr;gap:8px}
+ .blk{padding:52px 0 60px}
+}
+</style>
+</head>
+<body>
+
+<nav><div class="w">
+  <a class="logo" href="#top">Axel Riffo</a>
+  <ul><li><a href="#proyectos">Proyectos</a></li><li><a href="#experiencia">Experiencia</a></li><li><a href="#contacto">Contacto</a></li></ul>
+</div></nav>
+
+<header class="hero" id="top"><div class="w">
+  <h1>Desarrollador <span>full stack</span></h1>
+  <div class="hrow">
+    <p>Soy Axel, ingeniero en informática en Santiago. Construyo <b>sistemas de inventario, tiendas en línea y apps</b>, con experiencia previa en redes y ciberseguridad.</p>
+    <div class="btns">
+      <a class="btn p" href="#proyectos">Ver proyectos</a>
+      <a class="btn" href="https://www.linkedin.com/in/axelriffoti/">LinkedIn</a>
+      <a class="btn" href="https://github.com/VxelR">GitHub</a>
+    </div>
+  </div>
+</div></header>
+
+<section class="lime blk" id="proyectos"><div class="w">
+  <div class="intro">
+    <div><p class="tag">Proyecto principal · lanza en enero 2027</p><h2>RIZU</h2></div>
+    <div><p>Estudio de desarrollo que estoy armando. Además de la vitrina, el sitio incluye un espacio para que cada cliente converse, cotice y siga sus avances.</p><p class="stack-tags">Next.js / Supabase / Cloudflare</p></div>
+  </div>
+  <figure><div class="frame"><img src="img/rizu.png" alt="Portada del sitio de RIZU" width="1440" height="585"></div><figcaption>Sitio corriendo en local, antes del lanzamiento.</figcaption></figure>
+</div></section>
+
+<section class="dark blk"><div class="w">
+  <div class="intro">
+    <div><p class="tag" style="color:var(--ac)">Launcher para Android TV</p><h2>RizuTV</h2></div>
+    <div><p>Reemplaza la pantalla de inicio de Google TV y Android TV, se actualiza desde la misma tele y trae un instalador para Windows que la deja lista.</p><p class="stack-tags">Java / C# / Android TV</p></div>
+  </div>
+  <figure class="duo">
+    <div class="frame"><img src="img/rizutv-instalador.png" alt="Instalador de RizuTV: elección de apps a desactivar" width="1280" height="768"></div>
+    <div class="frame"><img src="img/rizutv-guia.png" alt="Instalador de RizuTV: guía paso a paso para preparar la tele" width="1280" height="768"></div>
+  </figure>
+</div></section>
+
+<section><div class="w">
+  <article class="row">
+    <div><p class="tag">En uso interno · PetKingdom.cl</p><h3>Despachos<br>y stock</h3></div>
+    <div><p>Sistema que integra los despachos con el stock de Bsale para tener un inventario más confiable.</p><p class="stack-tags">Node.js / API Bsale</p></div>
+  </article>
+  <article class="row">
+    <div><p class="tag">En desarrollo</p><h3>Tienda de joyas</h3></div>
+    <div><p>Tema y plugin propios: pago con Webpay Plus, envíos por zona y administración desde el celular.</p><p class="stack-tags">WooCommerce / PHP</p></div>
+  </article>
+  <article class="row">
+    <div><p class="tag">En desarrollo</p><h3>NotHero's</h3></div>
+    <div><p>Cooperativo en línea de 1 a 4 jugadores: mazmorras oscuras y combate táctico donde cada paso cuenta.</p><p class="stack-tags">Unreal Engine 5 / C++</p></div>
+  </article>
+</div></section>
+
+<section class="paper blk" id="experiencia"><div class="w">
+  <h2 style="margin-bottom:40px">Experiencia</h2>
+  <div class="job"><p class="d">Feb 2026 — hoy</p><h3>Encargado de TI<br>PetKingdom.cl</h3><p>Soporte interno, herramientas a medida, redes sociales y apoyo en logística.</p></div>
+  <div class="job"><p class="d">Abr — jul 2024</p><h3>Desarrollador Full Stack<br>Basgo</h3><p>Sistema de cotizaciones con control de inventario y usuarios en Django y Angular, con Scrum.</p></div>
+  <div class="job"><p class="d">Ene — mar 2024</p><h3>Administrador de redes<br>Tunning Ing.</h3><p>Infraestructura de redes, soporte a usuarios e inventario de equipos.</p></div>
+  <div class="job"><p class="d">Ago — nov 2023</p><h3>Ciberseguridad y desarrollo<br>Tunning Ing. (práctica)</h3><p>Implementación del SIEM Wazuh e inventario en Django y React.</p></div>
+  <p class="skills">Django <i>/</i> Node.js <i>/</i> Angular <i>/</i> React <i>/</i> Next.js <i>/</i> PHP <i>/</i> PostgreSQL <i>/</i> Java <i>/</i> C# <i>/</i> C++ <i>/</i> Wazuh</p>
+  <p style="margin-top:20px;font-weight:600">Ingeniería en Informática, Duoc UC.</p>
+</div></section>
+
+<section class="lime end" id="contacto"><div class="w">
+  <h2>¿Hablamos?</h2>
+  <div class="btns">
+    <a class="btn" style="background:var(--ink);border-color:var(--ink);color:var(--tx)" href="https://www.linkedin.com/in/axelriffoti/">Escríbeme por LinkedIn</a>
+    <a class="btn" style="border-color:var(--ink)" href="https://github.com/VxelR">GitHub</a>
+  </div>
+</div></section>
+
+<footer class="lime"><div class="w">Axel Riffo · Santiago, Chile</div></footer>
+<script>
+/* Desplazamiento suave con imán entre secciones. Solo rueda y trackpad. */
+(()=>{
+if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+let meta=scrollY,pos=scrollY,vel=0,w=10,antes=0,anim=0,t=0,propio=false,desde=null;
+const cab=()=>document.querySelector("nav").offsetHeight;
+const maxY=()=>document.documentElement.scrollHeight-innerHeight;
+const comienzos=()=>[...document.querySelectorAll("header,section,.row")]
+ .map(el=>Math.round(el.getBoundingClientRect().top+scrollY-cab())).filter(y=>y>=0&&y<=maxY()+2);
+const masCercano=y=>{let m=null;for(const c of comienzos())if(m===null||Math.abs(c-y)<Math.abs(m-y))m=c;return m};
+const relieve=()=>Math.min(160,innerHeight*.22);
+const mover=y=>{propio=true;scrollTo({top:y,behavior:"instant"})};
+const paso=ahora=>{
+ const dt=Math.min(.05,(ahora-(antes||ahora-16))/1000);antes=ahora;
+ const a=w*w*(meta-pos)-2*w*vel;vel+=a*dt;pos+=vel*dt;
+ if(Math.abs(meta-pos)<.3&&Math.abs(vel)<4){pos=meta;vel=0}
+ mover(pos);anim=pos!==meta||vel?requestAnimationFrame(paso):0;if(!anim)antes=0;
+};
+const correr=()=>{if(!anim)anim=requestAnimationFrame(paso)};
+const BLOQUES="h1,h2,h3,p,li,figure,img,.btn";
+const asentar=()=>{
+ const dir=desde===null?0:Math.sign(meta-desde),gesto=desde===null?0:Math.abs(meta-desde);desde=null;
+ const tope=cab(),y=meta,lim=Math.min(260,innerHeight*.4);let c=null;
+ for(const x of comienzos()){const d=x-y;if(dir&&Math.sign(d)!==dir&&Math.abs(d)>4)continue;
+  if(Math.abs(d)<=relieve()&&(c===null||Math.abs(d)<Math.abs(c-y)))c=x}
+ if(c===null){
+  const L=y+tope;let arriba=Infinity,abajo=-Infinity;
+  for(const el of document.querySelectorAll(`:is(header,section,footer) :is(${BLOQUES})`)){
+   const r=el.getBoundingClientRect();if(!r.height||r.height>innerHeight*.5)continue;
+   const top=r.top+scrollY,bot=r.bottom+scrollY;
+   if(top<L-2&&bot>L+2){arriba=Math.min(arriba,top);abajo=Math.max(abajo,bot)}
+  }
+  if(arriba===Infinity)return;
+  const sube=arriba-14-tope,baja=abajo+2-tope;
+  const peso=v=>Math.abs(v-y)*(dir&&Math.sign(v-y)===dir?.7:1);
+  const vale=v=>Math.abs(v-y)<=lim&&(!dir||Math.sign(v-y)===dir||Math.abs(v-y)<=gesto*.5);
+  c=[sube,baja].filter(vale).sort((p,q)=>peso(p)-peso(q))[0]??null;
+  if(c===null)return;
+ }
+ w=6;meta=Math.min(maxY(),Math.max(0,c));correr();
+};
+const rueda=e=>{
+ if(e.ctrlKey||!e.deltaY||Math.abs(e.deltaX)>Math.abs(e.deltaY))return;
+ e.preventDefault();
+ if(!anim){pos=meta=scrollY;vel=0}
+ w=10;if(desde===null)desde=meta;
+ let dy=e.deltaMode===1?e.deltaY*32:e.deltaMode===2?e.deltaY*innerHeight:e.deltaY;
+ const c=masCercano(meta+dy);
+ if(c!==null){const dist=Math.abs(c-meta);if(dist<relieve())dy*=.35+.65*(dist/relieve())}
+ meta=Math.min(maxY(),Math.max(0,meta+dy));
+ correr();clearTimeout(t);t=setTimeout(asentar,120);
+};
+const otro=()=>{cancelAnimationFrame(anim);anim=0;antes=0;vel=0;desde=null;clearTimeout(t)};
+addEventListener("wheel",rueda,{passive:false});
+for(const ev of["touchstart","keydown","mousedown"])addEventListener(ev,otro,{passive:true});
+addEventListener("scroll",()=>{if(propio){propio=false;return}if(!anim){pos=meta=scrollY;vel=0}},{passive:true});
+})();
+</script>
+</body>
+</html>
